@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "collection": "security",
+    "schemaVersion": 1,
+    "storageEngine": "local-json",
+    "updatedAt": "2026-12-27T17:16:33.087Z"
+  },
+  "data": {
+    "algorithm": "scrypt",
+    "params": {
+      "N": 16384,
+      "r": 8,
+      "p": 1,
+      "keylen": 64
+    },
+    "salt": "NAdEqTaVbOkBbJejfyHAleP8jPfwvEuou8VpUoZFpN0=",
+    "hash": "cEA/J6grg4IKFqzTsU1F+TziMhb0cX2zKvTuF9nE/evdoFj1PrhnN0gDNVq9mwvXAefDtrjQep9vHx1OfcL/5g==",
+    "passwordVersion": 3,
+    "initializedAt": "2026-12-27T17:15:11.836Z",
+    "passwordChangedAt": "2026-12-27T17:16:33.087Z",
+    "updatedAt": "2026-12-27T17:16:33.087Z"
+  }
+}

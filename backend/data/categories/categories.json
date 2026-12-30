@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "collection": "categories",
+    "schemaVersion": 1,
+    "storageEngine": "local-json",
+    "updatedAt": "2026-12-30T18:39:47.695Z"
+  },
+  "records": [
+    {
+      "id": "cat_3007ad3a-a350-49be-8817-fb64630af164",
+      "name": "Saloon",
+      "normalizedName": "saloon",
+      "description": "",
+      "source": "auto",
+      "createdAt": "2026-12-30T18:39:47.695Z",
+      "updatedAt": "2026-12-30T18:39:47.695Z"
+    }
+  ]
+}

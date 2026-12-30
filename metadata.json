@@ -1,0 +1,6 @@
+{
+  "name": "AKorix Lead Management CRM",
+  "description": "Phase 1 foundation for AKorix Digital Solutions Lead Management CRM featuring local JSON file-based storage, automatic country and category registration, REST API services, and mobile-first responsive architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

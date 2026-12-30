@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "collection": "followups",
+    "schemaVersion": 1,
+    "storageEngine": "local-json",
+    "updatedAt": "2026-12-26T11:24:29.744Z"
+  },
+  "records": []
+}

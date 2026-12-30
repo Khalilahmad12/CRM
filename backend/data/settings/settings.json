@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "collection": "settings",
+    "schemaVersion": 1,
+    "storageEngine": "local-json",
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  },
+  "data": {
+    "companyName": "AKorix Digital Solutions",
+    "applicationName": "AKorix Lead Management CRM",
+    "storageDriver": "json",
+    "environmentPhase": "Phase 1",
+    "defaultLeadStatus": "new",
+    "defaultCurrency": "USD",
+    "autoRegisterCountries": true,
+    "autoRegisterCategories": true,
+    "duplicateCheckFields": ["email", "phone"],
+    "importMaxRows": 5000,
+    "updatedAt": "2026-01-01T00:00:00.000Z"
+  }
+}

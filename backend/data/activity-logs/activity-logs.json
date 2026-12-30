@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "collection": "activityLogs",
+    "schemaVersion": 1,
+    "storageEngine": "local-json",
+    "updatedAt": "2026-12-30T18:39:47.768Z"
+  },
+  "records": [
+    {
+      "id": "log_0a27aaf7-c2ce-4f2a-b8cb-c7a508bc8130",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_04b4cfd9-62e6-46e2-ae06-7d07fc1d6414",
+      "summary": "Added country \"Pakistan\".",
+      "metadata": {
+        "normalizedName": "pakistan",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:11:32.408Z"
+    },
+    {
+      "id": "log_9b133963-205c-4f52-bcd8-30fa8184bc6b",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_d62161b0-2676-47e0-b89c-0a00626e6cf0",
+      "summary": "Added country \"United States\".",
+      "metadata": {
+        "normalizedName": "united-states",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:11:32.428Z"
+    },
+    {
+      "id": "log_50b22392-abcb-45e4-8cc3-b4e98b5ff980",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_033d6654-c3ee-49e0-87a5-94f9d472fe58",
+      "summary": "Added country \"Brazil\".",
+      "metadata": {
+        "normalizedName": "brazil",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:11:32.438Z"
+    },
+    {
+      "id": "log_ceaaaef5-2698-4a88-9b6b-970870e09395",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_ee4f945c-fbf4-4026-978c-b7f45705dc03",
+      "summary": "Added country \"United Kingdom\".",
+      "metadata": {
+        "normalizedName": "united-kingdom",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:11:32.449Z"
+    },
+    {
+      "id": "log_eec6a8fc-39ce-4d1d-bfd3-0db4f45f01d7",
+      "action": "category.created",
+      "entityType": "category",
+      "entityId": "cat_a825146c-c614-4aa6-84ab-d7927dfd0bc3",
+      "summary": "Added category \"Dental Clinic\".",
+      "metadata": {
+        "normalizedName": "dental-clinic",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:11:32.464Z"
+    },
+    {
+      "id": "log_526a9542-6342-4d73-a364-8e936ecb3e95",
+      "action": "category.created",
+      "entityType": "category",
+      "entityId": "cat_1e26d80f-6df0-49c4-ac48-fd96a76411e7",
+      "summary": "Added category \"Hospitality\".",
+      "metadata": {
+        "normalizedName": "hospitality",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:11:32.479Z"
+    },
+    {
+      "id": "log_948d8aa3-3be1-42c9-a5de-2e4b1239c1c7",
+      "action": "category.created",
+      "entityType": "category",
+      "entityId": "cat_78cfc125-4625-4a2a-98b5-96e947a45d3b",
+      "summary": "Added category \"Logistics\".",
+      "metadata": {
+        "normalizedName": "logistics",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:11:32.492Z"
+    },
+    {
+      "id": "log_1e335a58-ead5-46ea-8fd5-d403d4469475",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_75c38dd5-e6f0-4887-91bb-2623fd4ffba7",
+      "summary": "Added country \"Pakistan\".",
+      "metadata": {
+        "normalizedName": "pakistan",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:04.410Z"
+    },
+    {
+      "id": "log_86fb5ffe-15dd-40e5-9d3a-e7020dd467db",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_4d967de3-0bcc-4785-845d-19c64c7cb406",
+      "summary": "Added country \"United States\".",
+      "metadata": {
+        "normalizedName": "united-states",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:04.425Z"
+    },
+    {
+      "id": "log_8e13ed21-dba6-4053-865d-1fc5005d83a6",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_6c05c5a9-9a2a-428f-9514-f48b8c5e935e",
+      "summary": "Added country \"Brazil\".",
+      "metadata": {
+        "normalizedName": "brazil",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:04.434Z"
+    },
+    {
+      "id": "log_ce03e420-73f3-40ce-be59-e8b44ad34fb8",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_2ca27aa1-43cb-449a-bbb6-cb5fccb3e2ea",
+      "summary": "Added country \"United Kingdom\".",
+      "metadata": {
+        "normalizedName": "united-kingdom",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:04.441Z"
+    },
+    {
+      "id": "log_1ccfc8f1-b804-41cd-bb61-ee3b9e1d1c19",
+      "action": "category.created",
+      "entityType": "category",
+      "entityId": "cat_3fb90169-0a89-4071-9f8d-3ea05c31f6c4",
+      "summary": "Added category \"Dental Clinic\".",
+      "metadata": {
+        "normalizedName": "dental-clinic",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:04.447Z"
+    },
+    {
+      "id": "log_17aaa0d5-76eb-4509-af52-5b2d6217084e",
+      "action": "category.created",
+      "entityType": "category",
+      "entityId": "cat_8a565c63-c4af-4fb7-84e2-41a3fd4a7265",
+      "summary": "Added category \"Hospitality\".",
+      "metadata": {
+        "normalizedName": "hospitality",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:04.452Z"
+    },
+    {
+      "id": "log_150c1768-f9a6-4b19-8494-e26eaa4e3e50",
+      "action": "category.created",
+      "entityType": "category",
+      "entityId": "cat_61c21dc2-eb78-40e2-9e2c-d2981bff9eb0",
+      "summary": "Added category \"Logistics\".",
+      "metadata": {
+        "normalizedName": "logistics",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:04.461Z"
+    },
+    {
+      "id": "log_226cf673-c8de-46ca-99fb-1788a4e6f329",
+      "action": "lead.created",
+      "entityType": "lead",
+      "entityId": "lead_bd33d406-9466-46f8-9179-1c0dab1c67d4",
+      "summary": "Added lead \"ABC Dental Clinic\" [92-1] via Google Maps (Pakistan · Dental Clinic).",
+      "metadata": {
+        "serialNumber": "92-1",
+        "countryISO2": "PK",
+        "callingCode": "+92",
+        "sourcePlatform": "google_maps",
+        "countryAutoCreated": false,
+        "categoryAutoCreated": false
+      },
+      "createdAt": "2026-12-26T15:12:04.473Z"
+    },
+    {
+      "id": "log_9e6fb0a5-56a6-4931-b4bb-e413c2659f5b",
+      "action": "followup.created",
+      "entityType": "followup",
+      "entityId": "fup_34d0fac9-8669-4a9a-b43b-4c4816da0403",
+      "summary": "Scheduled Phone follow-up for \"ABC Dental Clinic\" on 2026-12-28.",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:04.487Z"
+    },
+    {
+      "id": "log_17f3126e-7607-4fde-8cc2-3476c28aa736",
+      "action": "lead.contact_logged",
+      "entityType": "lead",
+      "entityId": "lead_bd33d406-9466-46f8-9179-1c0dab1c67d4",
+      "summary": "Logged Phone contact with \"ABC Dental Clinic\": Introductory discovery call completed.",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:04.487Z"
+    },
+    {
+      "id": "log_966fc688-829e-4755-8b72-69f07cb80da8",
+      "action": "lead.contact_logged",
+      "entityType": "lead",
+      "entityId": "lead_bd33d406-9466-46f8-9179-1c0dab1c67d4",
+      "summary": "Logged Email contact with \"ABC Dental Clinic\": Sent AKorix website & SEO proposal.",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:04.496Z"
+    },
+    {
+      "id": "log_727ceef6-1653-4599-9e3f-2deddb470d6c",
+      "action": "followup.created",
+      "entityType": "followup",
+      "entityId": "fup_7543e6a3-4902-46c5-81af-606a503c2246",
+      "summary": "Scheduled WhatsApp follow-up for \"ABC Dental Clinic\" on 2026-12-10.",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:04.501Z"
+    },
+    {
+      "id": "log_7a708798-f0bb-432e-9f96-148c2eccefb6",
+      "action": "followup.created",
+      "entityType": "followup",
+      "entityId": "fup_d66e3824-2b18-4f49-8059-f06ea4dc62aa",
+      "summary": "Scheduled Email follow-up for \"ABC Dental Clinic\" on 2026-12-15.",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:04.508Z"
+    },
+    {
+      "id": "log_6ca6e8f9-2450-41b0-9efa-647561ef3be9",
+      "action": "followup.completed",
+      "entityType": "followup",
+      "entityId": "fup_d66e3824-2b18-4f49-8059-f06ea4dc62aa",
+      "summary": "Completed follow-up for \"ABC Dental Clinic\".",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:04.542Z"
+    },
+    {
+      "id": "log_13f3b8ce-1f34-4885-92ef-abf443fe48bc",
+      "action": "lead.created",
+      "entityType": "lead",
+      "entityId": "lead_f44eb457-b418-41c5-8315-669dea0e98a2",
+      "summary": "Added lead \"Bare Minimum Studio\" via Manual (United States).",
+      "metadata": {
+        "serialNumber": null,
+        "countryISO2": "US",
+        "callingCode": "+1",
+        "sourcePlatform": "manual",
+        "countryAutoCreated": false,
+        "categoryAutoCreated": false
+      },
+      "createdAt": "2026-12-26T15:12:04.555Z"
+    },
+    {
+      "id": "log_08be6391-ddd2-4912-9a3e-1c18b5f49be3",
+      "action": "lead.created",
+      "entityType": "lead",
+      "entityId": "lead_ea8bd75c-70cc-480b-9f36-ca2e52dd6f37",
+      "summary": "Added lead \"Café Müller & Co. — São Paulo\" [55-1] via Google Maps (Brazil · Hospitality).",
+      "metadata": {
+        "serialNumber": "55-1",
+        "countryISO2": "BR",
+        "callingCode": "+55",
+        "sourcePlatform": "google_maps",
+        "countryAutoCreated": false,
+        "categoryAutoCreated": false
+      },
+      "createdAt": "2026-12-26T15:12:04.565Z"
+    },
+    {
+      "id": "log_2dbe48b5-8373-41a3-9f8d-d87a645e97f6",
+      "action": "lead.created",
+      "entityType": "lead",
+      "entityId": "lead_ff252da5-7fcf-4784-bc4a-872964a888f3",
+      "summary": "Added lead \"ABC Dental Clinic\" [92-2] via Google Maps (Pakistan · Dental Clinic).",
+      "metadata": {
+        "serialNumber": "92-2",
+        "countryISO2": "PK",
+        "callingCode": "+92",
+        "sourcePlatform": "google_maps",
+        "countryAutoCreated": false,
+        "categoryAutoCreated": false
+      },
+      "createdAt": "2026-12-26T15:12:04.576Z"
+    },
+    {
+      "id": "log_a71f0e0e-0615-4be1-bc32-dd391083f40e",
+      "action": "lead.created",
+      "entityType": "lead",
+      "entityId": "lead_1ed21f13-249e-4055-b9b0-64bbb89fad22",
+      "summary": "Added lead \"Apex Logistics Ltd\" via Facebook (United Kingdom · Logistics).",
+      "metadata": {
+        "serialNumber": null,
+        "countryISO2": "GB",
+        "callingCode": "+44",
+        "sourcePlatform": "facebook",
+        "countryAutoCreated": false,
+        "categoryAutoCreated": false
+      },
+      "createdAt": "2026-12-26T15:12:04.587Z"
+    },
+    {
+      "id": "log_417b9c7c-d771-44b1-a4de-650690a611e0",
+      "action": "lead.pdf_exported",
+      "entityType": "lead",
+      "entityId": "lead_bd33d406-9466-46f8-9179-1c0dab1c67d4",
+      "summary": "Exported individual PDF report for \"ABC Dental Clinic\".",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:04.980Z"
+    },
+    {
+      "id": "log_c3a552da-7932-4d40-bb48-18395e0228be",
+      "action": "country.created",
+      "entityType": "country",
+      "entityId": "ctry_865ac914-196c-4e13-9eb8-6707c3509c30",
+      "summary": "Added country \"Pakistan\".",
+      "metadata": {
+        "normalizedName": "pakistan",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:14.398Z"
+    },
+    {
+      "id": "log_c9729953-b4da-4d55-8e44-2e9530a8beb1",
+      "action": "category.created",
+      "entityType": "category",
+      "entityId": "cat_f229cfaf-e79f-4e88-8a3c-0fcb91ae69dd",
+      "summary": "Added category \"Dental Clinic\".",
+      "metadata": {
+        "normalizedName": "dental-clinic",
+        "source": "manual"
+      },
+      "createdAt": "2026-12-26T15:12:14.413Z"
+    },
+    {
+      "id": "log_93fa19a6-9626-4a3f-a310-83813b65d293",
+      "action": "lead.created",
+      "entityType": "lead",
+      "entityId": "lead_2a88f178-663b-4bf9-be0b-47234edf9d2d",
+      "summary": "Added lead \"ABC Dental Clinic\" [92-3] via Google Maps (Pakistan · Dental Clinic).",
+      "metadata": {
+        "serialNumber": "92-3",
+        "countryISO2": "PK",
+        "callingCode": "+92",
+        "sourcePlatform": "google_maps",
+        "countryAutoCreated": false,
+        "categoryAutoCreated": false
+      },
+      "createdAt": "2026-12-26T15:12:14.423Z"
+    },
+    {
+      "id": "log_17bf818b-a241-44bc-809f-342287bdad78",
+      "action": "lead.contact_logged",
+      "entityType": "lead",
+      "entityId": "lead_2a88f178-663b-4bf9-be0b-47234edf9d2d",
+      "summary": "Logged Email contact with \"ABC Dental Clinic\": Sent AKorix website & SEO proposal.",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:14.428Z"
+    },
+    {
+      "id": "log_43b7510a-894b-4804-b26a-2f87b251395f",
+      "action": "lead.pdf_exported",
+      "entityType": "lead",
+      "entityId": "lead_2a88f178-663b-4bf9-be0b-47234edf9d2d",
+      "summary": "Exported individual PDF report for \"ABC Dental Clinic\".",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:12:14.674Z"
+    },
+    {
+      "id": "log_4d19046c-770c-4f74-9cce-f90d8eb985d3",
+      "action": "lead.pdf_exported",
+      "entityType": "lead",
+      "entityId": "lead_effd8747-e63e-42a8-8c37-cd95a69b9402",
+      "summary": "Exported individual PDF report for \"ABC Dental Clinic\".",
+      "metadata": {},
+      "createdAt": "2026-12-26T15:13:51.956Z"
+    },
+    {
+      "id": "log_96b91319-c0dd-4042-adfa-aeb39eacfe25",
+      "action": "security.unlocked",
+      "entityType": "security",
+      "entityId": "app-lock",
+      "summary": "Application unlocked successfully.",
+      "metadata": {},
+      "createdAt": "2026-12-27T18:13:17.363Z"
+    },
+    {
+      "id": "log_429cfe11-55eb-4e38-9165-deaef683d521",
+      "action": "security.unlocked",
+      "entityType": "security",
+      "entityId": "app-lock",
+      "summary": "Application unlocked successfully.",
+      "metadata": {},
+      "createdAt": "2026-12-30T18:38:59.315Z"
+    },
+    {
+      "id": "log_1015dc50-7b17-49c9-af24-8fcdabd3c7d6",
+      "action": "security.unlocked",
+      "entityType": "security",
+      "entityId": "app-lock",
+      "summary": "Application unlocked successfully.",
+      "metadata": {},
+      "createdAt": "2026-12-30T18:39:13.404Z"
+    },
+    {
+      "id": "log_4b9f71b6-828e-4c96-9b9f-ee64d97cd8aa",
+      "action": "country.auto_registered",
+      "entityType": "country",
+      "entityId": "ctry_eaa4abd2-a6df-42cb-8ea1-cbe117f243ee",
+      "summary": "Auto-registered country \"Pakistan\" from lead entry.",
+      "metadata": {
+        "normalizedName": "pakistan",
+        "source": "auto"
+      },
+      "createdAt": "2026-12-30T18:39:47.709Z"
+    },
+    {
+      "id": "log_b3596c98-be6f-48e1-a6a1-16548cd61d0b",
+      "action": "category.auto_registered",
+      "entityType": "category",
+      "entityId": "cat_3007ad3a-a350-49be-8817-fb64630af164",
+      "summary": "Auto-registered category \"Saloon\" from lead entry.",
+      "metadata": {
+        "normalizedName": "saloon",
+        "source": "auto"
+      },
+      "createdAt": "2026-12-30T18:39:47.711Z"
+    },
+    {
+      "id": "log_3199e1e2-80cc-4c00-9331-f5e64392dad7",
+      "action": "lead.created",
+      "entityType": "lead",
+      "entityId": "lead_a5b7d043-b97f-4213-8a44-944c0dd31a5a",
+      "summary": "Added lead \"dddd\" via Manual (Pakistan · Saloon).",
+      "metadata": {
+        "serialNumber": null,
+        "countryISO2": "PK",
+        "callingCode": "+92",
+        "sourcePlatform": "manual",
+        "countryAutoCreated": true,
+        "categoryAutoCreated": true
+      },
+      "createdAt": "2026-12-30T18:39:47.762Z"
+    }
+  ]
+}

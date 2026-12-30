@@ -1,0 +1,28 @@
+{
+  "name": "akorix-crm-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AKorix Lead Management CRM — Express.js backend with Backblaze B2 cloud storage",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "backup:json": "node scripts/backupJsonData.js",
+    "migrate:b2": "node scripts/migrateJsonToB2.js",
+    "migrate:b2:dry": "node scripts/migrateJsonToB2.js --dry-run",
+    "backup:b2": "node scripts/exportB2Backup.js",
+    "restore:b2": "node scripts/restoreB2Backup.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1199.0",
+    "cors": "^2.8.6",
+    "csv-parser": "^3.2.1",
+    "dotenv": "^17.2.3",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.21.0",
+    "world-countries": "^5.1.0"
+  }
+}

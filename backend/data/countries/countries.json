@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "collection": "countries",
+    "schemaVersion": 1,
+    "storageEngine": "local-json",
+    "updatedAt": "2026-12-30T18:39:47.695Z"
+  },
+  "records": [
+    {
+      "id": "ctry_eaa4abd2-a6df-42cb-8ea1-cbe117f243ee",
+      "name": "Pakistan",
+      "normalizedName": "pakistan",
+      "code": "PK",
+      "callingCode": "+92",
+      "source": "auto",
+      "createdAt": "2026-12-30T18:39:47.695Z",
+      "updatedAt": "2026-12-30T18:39:47.695Z"
+    }
+  ]
+}
