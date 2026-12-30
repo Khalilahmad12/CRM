@@ -25,7 +25,7 @@ export function setUnauthorizedHandler(handler) {
 }
 
 const apiClient = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || '/api',
+  baseURL: 'https://crm-1-1e1b.onrender.com/api',
   timeout: 20000,
   headers: {
     'Content-Type': 'application/json',
