@@ -106,18 +106,9 @@ export async function handleExportLeads(req, res, next) {
     if (format === 'pdf') {
       const buffer = await exportLeadsAsPdf(filters);
       const filename = buildReportFilename('all', 'pdf');
-      const stored = await storage.storeFileObject({
-        kind: 'export',
-        filename,
-        buffer,
-        contentType: 'application/pdf',
-        format: 'pdf',
-        reportType: 'leads-export',
-      });
       res.setHeader('Content-Type', 'application/pdf');
       res.setHeader('Content-Disposition', createContentDispositionHeader(filename));
       res.setHeader('X-Content-Type-Options', 'nosniff');
-      res.setHeader('X-Export-File-Id', stored.id);
       return res.send(buffer);
     }
 

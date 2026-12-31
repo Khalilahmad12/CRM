@@ -8,7 +8,6 @@ import {
   LayoutDashboard,
   Lock,
   Menu,
-  Plus,
   Settings,
   ShieldCheck,
   Users,
@@ -32,7 +31,6 @@ export default function AppShell({
   pageTitle,
   dataEntrySettings,
   onSelectTab,
-  onOpenAddLead,
   onLockNow,
   children,
 }) {
@@ -477,15 +475,6 @@ export default function AppShell({
                 </div>
               )}
             </div>
-
-            <button
-              type="button"
-              onClick={onOpenAddLead}
-              className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 min-h-[40px] lg:min-h-[38px] rounded-lg bg-[#FE9A00] text-zinc-950 text-sm font-semibold hover:bg-[#E58A00] transition-colors whitespace-nowrap shrink-0"
-            >
-              <Plus className="w-4 h-4 shrink-0" />
-              <span className="hidden sm:inline">Add Lead</span>
-            </button>
           </div>
         </header>
 

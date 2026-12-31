@@ -7,7 +7,6 @@ import {
   deleteB2Object,
   getB2Object,
   headB2Object,
-  listB2Objects,
   normalizeObjectKey,
   putB2Object,
   sanitizeB2ErrorMessage,
@@ -830,24 +829,12 @@ export const b2StorageService = {
       });
     }
 
-    let backupCount = 0;
-    if (health.connected) {
-      try {
-        const prefix = normalizeObjectKey(config.b2.prefix, 'backups');
-        const objs = await listB2Objects(prefix);
-        backupCount = objs.filter((item) => item.key.endsWith('/manifest.json')).length;
-      } catch (err) {
-        console.warn('[B2] Unable to count backups during health check:', sanitizeB2ErrorMessage(err));
-      }
-    }
-
     return {
       driver: 'b2',
       dataDirectory: `b2://${config.b2.bucketName}/${config.b2.prefix}/database`,
       bucket: config.b2.bucketName,
       region: config.b2.region,
       prefix: config.b2.prefix,
-      backupCount,
       database: {
         driver: 'b2',
         connected: health.connected,

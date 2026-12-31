@@ -30,7 +30,6 @@ export async function getHealth(_req, res, next) {
         bucket: summary.bucket || null,
         region: summary.region || null,
         prefix: summary.prefix || null,
-        backupCount: summary.backupCount ?? 0,
         collections: summary.collections,
       },
       runtime: {

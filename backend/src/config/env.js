@@ -99,20 +99,13 @@ export const config = Object.freeze({
     applicationKey: b2ApplicationKey,
     prefix: b2Prefix,
     configured: b2Configured,
-    backupIntervalHours: Math.max(
-      1,
-      Math.min(168, Number(process.env.B2_BACKUP_INTERVAL_HOURS || 24) || 24)
-    ),
-    backupRetentionCount: Math.max(
-      3,
-      Math.min(365, Number(process.env.B2_BACKUP_RETENTION_COUNT || 30) || 30)
-    ),
   }),
   maxUploadBytes: 15 * 1024 * 1024, // 15 MB
   allowedOrigins: parseOriginList(
     process.env.CORS_ORIGIN,
     process.env.ALLOWED_ORIGINS,
-    process.env.FRONTEND_URL
+    process.env.FRONTEND_URL,
+    process.env.APP_URL
   ),
   appName: 'AKorix Lead Management CRM',
   companyName: 'AKorix Digital Solutions',

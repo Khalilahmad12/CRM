@@ -24,7 +24,6 @@ import {
   generateIndividualLeadPdf,
 } from '../services/importExport/pdfReportService.js';
 import { logActivity } from '../services/activityLogService.js';
-import { getStorageRepository } from '../services/storage/index.js';
 
 const ALLOWED_PDF_REPORT_TYPES = new Set([
   'all',
@@ -300,16 +299,6 @@ export async function handleExportLeadPdf(req, res, next) {
     }
 
     const { buffer, filename, lead } = await generateIndividualLeadPdf(leadId);
-    const storage = getStorageRepository();
-    const stored = await storage.storeFileObject({
-      kind: 'export',
-      filename,
-      buffer,
-      contentType: 'application/pdf',
-      format: 'pdf',
-      reportType: 'individual-lead',
-      relatedLeadId: lead.id,
-    });
 
     logActivity({
       action: 'lead.pdf_exported',
@@ -321,7 +310,6 @@ export async function handleExportLeadPdf(req, res, next) {
     res.setHeader('Content-Type', 'application/pdf');
     res.setHeader('Content-Disposition', createContentDispositionHeader(filename));
     res.setHeader('X-Content-Type-Options', 'nosniff');
-    res.setHeader('X-Export-File-Id', stored.id);
     return res.send(buffer);
   } catch (error) {
     return next(error);
@@ -363,16 +351,6 @@ export async function handleExportLeadsPdf(req, res, next) {
       filters: cleanFilters,
       leadIds: cleanLeadIds,
     });
-    const storage = getStorageRepository();
-    const stored = await storage.storeFileObject({
-      kind: 'export',
-      filename,
-      buffer,
-      contentType: 'application/pdf',
-      format: 'pdf',
-      reportType: normalizedType,
-      metadata: { recordCount: count },
-    });
 
     logActivity({
       action: 'leads.pdf_report_exported',
@@ -384,7 +362,6 @@ export async function handleExportLeadsPdf(req, res, next) {
     res.setHeader('Content-Type', 'application/pdf');
     res.setHeader('Content-Disposition', createContentDispositionHeader(filename));
     res.setHeader('X-Content-Type-Options', 'nosniff');
-    res.setHeader('X-Export-File-Id', stored.id);
     return res.send(buffer);
   } catch (error) {
     return next(error);
@@ -416,16 +393,6 @@ export async function handleExportLeadsBulkPdf(req, res, next) {
         leadIds: cleanLeadIds,
         filters: cleanFilters,
       });
-      const storage = getStorageRepository();
-      const stored = await storage.storeFileObject({
-        kind: 'export',
-        filename,
-        buffer,
-        contentType: 'application/zip',
-        format: 'zip',
-        reportType: 'bulk-zip',
-        metadata: { recordCount: count },
-      });
 
       logActivity({
         action: 'leads.bulk_zip_exported',
@@ -437,23 +404,12 @@ export async function handleExportLeadsBulkPdf(req, res, next) {
       res.setHeader('Content-Type', 'application/zip');
       res.setHeader('Content-Disposition', createContentDispositionHeader(filename));
       res.setHeader('X-Content-Type-Options', 'nosniff');
-      res.setHeader('X-Export-File-Id', stored.id);
       return res.send(buffer);
     }
 
     const { buffer, filename, count } = await generateBulkCombinedPdf({
       leadIds: cleanLeadIds,
       filters: cleanFilters,
-    });
-    const storage = getStorageRepository();
-    const stored = await storage.storeFileObject({
-      kind: 'export',
-      filename,
-      buffer,
-      contentType: 'application/pdf',
-      format: 'pdf',
-      reportType: 'bulk-combined',
-      metadata: { recordCount: count },
     });
 
     logActivity({
@@ -466,7 +422,6 @@ export async function handleExportLeadsBulkPdf(req, res, next) {
     res.setHeader('Content-Type', 'application/pdf');
     res.setHeader('Content-Disposition', createContentDispositionHeader(filename));
     res.setHeader('X-Content-Type-Options', 'nosniff');
-    res.setHeader('X-Export-File-Id', stored.id);
     return res.send(buffer);
   } catch (error) {
     return next(error);

@@ -4,10 +4,6 @@ import { resetB2Client, sanitizeB2ErrorMessage } from './config/b2.js';
 import { initializeStorage } from './services/storage/index.js';
 import { migrateGoogleMapsLeadSerials } from './services/leadMigrationService.js';
 import { initializeSecurity } from './services/authService.js';
-import {
-  startAutoBackupScheduler,
-  stopAutoBackupScheduler,
-} from './services/backupService.js';
 
 let httpServer = null;
 let shuttingDown = false;
@@ -24,7 +20,6 @@ async function shutdown(signal) {
   forceExitTimer.unref?.();
 
   try {
-    stopAutoBackupScheduler();
     if (httpServer) {
       await new Promise((resolve) => httpServer.close(resolve));
     }
@@ -59,9 +54,6 @@ async function startServer() {
       `[AKorix CRM Backend] Migrated ${migration.migratedCount} Google Maps lead(s) to serial numbers (backup: ${migration.backupFile})`
     );
   }
-
-  // Start automated daily backup scheduler
-  startAutoBackupScheduler();
 
   const app = createApiApp({ mountStandaloneHandlers: true });
 

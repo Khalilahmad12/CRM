@@ -8,7 +8,6 @@ import countryRoutes from './countryRoutes.js';
 import categoryRoutes from './categoryRoutes.js';
 import followupRoutes from './followupRoutes.js';
 import importExportRoutes from './importExportRoutes.js';
-import storageRoutes from './storageRoutes.js';
 import dataEntrySettingsRoutes from './dataEntrySettingsRoutes.js';
 import { activityLogRoutes, settingsRoutes } from './systemRoutes.js';
 
@@ -21,7 +20,6 @@ apiRouter.use('/auth', authRoutes);
 apiRouter.use(requireAuth);
 
 apiRouter.use('/health', healthRoutes);
-apiRouter.use('/storage', storageRoutes);
 apiRouter.use('/dashboard', dashboardRoutes);
 apiRouter.use('/leads', leadRoutes);
 apiRouter.use('/countries', countryRoutes);

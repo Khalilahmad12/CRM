@@ -26,7 +26,7 @@ export function setUnauthorizedHandler(handler) {
 
 const apiClient = axios.create({
   baseURL: 'https://crm-1-1e1b.onrender.com/api',
-  timeout: 20000,
+  timeout: 30000,
   headers: {
     'Content-Type': 'application/json',
     'X-Requested-With': 'XMLHttpRequest',
@@ -456,24 +456,6 @@ export const dataTransferApi = {
     );
     triggerBlobDownload(response.data, filename);
     return { filename };
-  },
-};
-
-export const storageApi = {
-  async listBackups() {
-    const response = await apiClient.get('/storage/backups');
-    return response.data;
-  },
-  async createBackup() {
-    const response = await apiClient.post('/storage/backups');
-    return response.data;
-  },
-  async restoreBackup(backupId) {
-    const response = await apiClient.post(
-      `/storage/backups/${encodeURIComponent(backupId)}/restore`,
-      { confirm: true }
-    );
-    return response.data;
   },
 };
 

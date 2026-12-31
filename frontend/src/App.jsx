@@ -277,7 +277,6 @@ export default function App() {
         if (tab === 'leads') setLeadStatusFilter('');
         setActiveTab(tab);
       }}
-      onOpenAddLead={openAddLead}
       onLockNow={handleLockNow}
     >
       {error && (
@@ -313,7 +312,6 @@ export default function App() {
         <DashboardPage
           dashboard={dashboard}
           loading={loading}
-          onAddLead={openAddLead}
           onOpenFollowups={() => setActiveTab('followups')}
           onSelectLead={openLeadDetails}
           onFilterByStatus={handleFilterByStatus}

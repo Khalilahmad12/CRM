@@ -1,38 +1,12 @@
-import {
-  createBackup,
-  listBackups,
-  restoreBackup,
-} from '../services/backupService.js';
 import { getStorageRepository } from '../services/storage/index.js';
 import { createContentDispositionHeader } from '../services/importExport/pdfReportService.js';
 
-export async function handleListBackups(_req, res, next) {
-  try {
-    const data = await listBackups();
-    return res.json({ ok: true, data });
-  } catch (error) {
-    return next(error);
-  }
-}
-
-export async function handleCreateBackup(_req, res, next) {
-  try {
-    const manifest = await createBackup({ trigger: 'manual', logEvent: true });
-    return res.status(201).json({ ok: true, data: manifest });
-  } catch (error) {
-    return next(error);
-  }
-}
-
-export async function handleRestoreBackup(req, res, next) {
-  try {
-    const backupId = String(req.params.backupId || '').trim();
-    const confirm = req.body?.confirm === true;
-    const result = await restoreBackup(backupId, { confirm });
-    return res.json({ ok: true, data: result });
-  } catch (error) {
-    return next(error);
-  }
+function isPdfExportRecord(file) {
+  if (!file || file.kind !== 'export') return false;
+  const fmt = String(file.format || '').toLowerCase();
+  const reportType = String(file.reportType || '').toLowerCase();
+  const name = String(file.filename || '').toLowerCase();
+  return fmt === 'pdf' || reportType === 'bulk-zip' || name.endsWith('.pdf');
 }
 
 export async function handleListStoredFiles(req, res, next) {
@@ -40,11 +14,15 @@ export async function handleListStoredFiles(req, res, next) {
     const storage = getStorageRepository();
     const kind = String(req.query.kind || '').trim().toLowerCase();
     const allowedKind = kind === 'export' || kind === 'upload' ? kind : '';
+    const requestedLimit = Math.max(1, Math.min(200, Number(req.query.limit) || 50));
     const files = await storage.listStoredFiles({
       kind: allowedKind,
-      limit: req.query.limit,
+      limit: 200,
     });
-    return res.json({ ok: true, count: files.length, data: files });
+    const visibleFiles = files
+      .filter((item) => !isPdfExportRecord(item))
+      .slice(0, requestedLimit);
+    return res.json({ ok: true, count: visibleFiles.length, data: visibleFiles });
   } catch (error) {
     return next(error);
   }

@@ -1,4 +1,4 @@
-import { ArrowRight, CalendarClock, Plus } from 'lucide-react';
+import { ArrowRight, CalendarClock } from 'lucide-react';
 import {
   formatShortDate,
   getPriorityTextClass,
@@ -10,7 +10,6 @@ import { formatDateTime } from '../utils/format.js';
 export default function DashboardPage({
   dashboard,
   loading,
-  onAddLead,
   onOpenFollowups,
   onSelectLead,
   onFilterByStatus,
@@ -89,14 +88,6 @@ export default function DashboardPage({
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-          <button
-            type="button"
-            onClick={onAddLead}
-            className="inline-flex items-center justify-center gap-1.5 min-h-[42px] px-4 rounded-lg bg-[#FE9A00] text-zinc-950 text-sm font-semibold hover:bg-[#E58A00] transition-colors whitespace-nowrap"
-          >
-            <Plus className="w-4 h-4 shrink-0" />
-            <span>Add Lead</span>
-          </button>
           <button
             type="button"
             onClick={onOpenFollowups}

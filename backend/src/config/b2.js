@@ -174,10 +174,6 @@ export function buildDatabaseObjectKey(fileName) {
   return normalizeObjectKey(config.b2.prefix, 'database', fileName);
 }
 
-export function buildBackupObjectKey(backupId, fileName = '') {
-  return normalizeObjectKey(config.b2.prefix, 'backups', backupId, fileName);
-}
-
 export function buildExportObjectKey(relativePath) {
   return normalizeObjectKey(config.b2.prefix, 'exports', relativePath);
 }
